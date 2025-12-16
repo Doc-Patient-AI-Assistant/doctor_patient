@@ -1,0 +1,492 @@
+{
+  "audio_file": "CAR0002",
+  "full_text": "What brings you in here today? Yeah, I have this pain in my chest. Okay, and where is the pain exactly? It's just right over on the. On the left side. Okay, and when did this pain start? It started just 30 minutes ago. Okay, and did it just come on randomly or were you doing something strenuous? I was just shoveling the driveway and it came on. Okay, and has that pain been getting worse at all over the last half an hour? No, it just came on suddenly and it's. Sorry. Yeah, the pain has been there this whole time and it's gotten worse ever since it started. Okay, and how would you describe the pain? Is it kind of like an aching pain or is it a sharp or tight tightness kind of pain? How would you describe it? It feels dull. I feel like there's a lot of pressure on my chest. Okay, and how do you rate the pain right now on a scale of 0 to 10? 0 being the least amount of pain you felt in your life, 10 being the worst? Seven. Seven. Okay. Have you had any similar episodes before? No, I've never had any chest pain before. Okay, and is the pain just staying in the region, the left chest area that you mentioned, or is it traveling to any other part of your body? No, I'm kind of just feeling it right here on the left side. Okay. Is there anything that you do that makes the pain either get worse or go away or, like, get better? I think it's a bit. Bit worse if I'm moving around or when I was walking in here. I think it. It made it a bit worse, but nothing has seemed to make it any better since it's starting. Okay. And does it change at all from you changing positions, like, if you're standing up versus sitting down or laying down? I think it's a little bit worse when. When I'm laying down. Okay. And other than the pain that you've been having, have you been having any other symptoms like a cough or difficulty breathing or any pain when you're breathing in or out? I've felt a little bit short of breath or having difficulty breathing since yesterday when the. Sorry. Since the pain started, but just the difficulty breathing. Okay. And have you recently injured your chest or surrounding area at all, like from fall or anything like that? I do play rugby and was tackled by another player yesterday, but. But my chest felt fine after that. Okay, so. But the pain just started half an hour ago? Yeah. Okay. Have you been traveling at all recently? No. Been at home. Okay. Has anyone around you been sick at all? No. No. Okay. Have you been having any symptoms like nausea or vomiting or any fevers or chills? No nausea or vomiting, but I do feel a little bit hot today. Okay. Have you measured your temperature at all? I did, and it was 38 degrees. Okay. And have you been having any kind of swelling in your legs or feet? No swelling in my legs. Okay. Have you been feeling tired at all, like increasingly fatigued? No, my energy has been good. Okay. Have you been having any kind of thumping or palpitations or feel like your heart has been racing at all? It does feel like it's beating faster right now. It usually only feels like this when I'm playing sports. Okay. And have you noticed any changes in your skin at all, any rashes? No rashes. Okay. Have you had any cough or runny nose or sore throat, any kind of those symptoms in. In the past month? A few weeks ago my nose was a little runny, but that went away on its own. I haven't had any cough. Okay, and have you been feeling dizzy at all or have you fainted? No. Dizziness and. No, I haven't fainted at all. Okay, just a few more questions. Have you had any diagnosis made by any physician, anything like diabetes or high blood pressure? Yeah, I've been told I have high cholesterol and high blood pressure. Okay, and do you take any medications for these things? I do take medications for both blood pressure and cholesterol. Rosuvastatin and. Lisinopril, and I take a multivitamin. Okay. And do you have any allergies to any medications at all? No allergies. Okay. Have you at all in the past been hospitalized for any reason? No hospitalizations, any previous surgeries? No. Okay. And within your family, has anyone passed away from a heart attack or any cancers that weren't in the family? No. No. Okay. And currently, right now, do you live alone? Do you live with someone? And where do you live? Like an apartment house? I living in a house with my parents. Okay. And do you currently work? Yeah, I drive a bus for the city. Okay. And in your daily routine, would you say you get enough exercise throughout the week? Yeah, usually on Sundays I'll go for a run. Okay. And how about your diet? How's your diet? Like, just regularly, Usually. I feel like it's fairly balanced overall. I might eat out a little bit too often, but try to eat as many vegetables as I can. Okay. And do you smoke cigarettes at all? I do, yes. I've been smoking for the last 20 years, roughly. Okay, how much do you smoke on an average day? About a half a pack to a pack a day. Okay. And do you drink? No alcohol. Okay. And any recreational drugs like marijuana? No marijuana, but I have used crystal meth in the past. Okay, and when was the last time that you used crystal meth? Six days ago. Six days ago. Okay. And how often do you use crystal method? I would say a couple of times a month. Okay. All right. And for how long have you been using crystal now? For the last seven years. Seven years. Okay. All right, thank you.",
+  "utterances": [
+    {
+      "speaker": "A",
+      "text": "What brings you in here today?",
+      "start_ms": 160,
+      "end_ms": 1200
+    },
+    {
+      "speaker": "B",
+      "text": "Yeah, I have this pain in my chest.",
+      "start_ms": 2880,
+      "end_ms": 5360
+    },
+    {
+      "speaker": "A",
+      "text": "Okay, and where is the pain exactly?",
+      "start_ms": 6960,
+      "end_ms": 9600
+    },
+    {
+      "speaker": "B",
+      "text": "It's just right over on the. On the left side.",
+      "start_ms": 10320,
+      "end_ms": 12960
+    },
+    {
+      "speaker": "A",
+      "text": "Okay, and when did this pain start?",
+      "start_ms": 14400,
+      "end_ms": 16960
+    },
+    {
+      "speaker": "B",
+      "text": "It started just 30 minutes ago.",
+      "start_ms": 18400,
+      "end_ms": 20160
+    },
+    {
+      "speaker": "A",
+      "text": "Okay, and did it just come on randomly or were you doing something strenuous?",
+      "start_ms": 21440,
+      "end_ms": 26560
+    },
+    {
+      "speaker": "B",
+      "text": "I was just shoveling the driveway and it came on.",
+      "start_ms": 28440,
+      "end_ms": 31960
+    },
+    {
+      "speaker": "A",
+      "text": "Okay, and has that pain been getting worse at all over the last half an hour?",
+      "start_ms": 33480,
+      "end_ms": 40920
+    },
+    {
+      "speaker": "B",
+      "text": "No, it just came on suddenly and it's. Sorry. Yeah, the pain has been there this whole time and it's gotten worse ever since it started.",
+      "start_ms": 41800,
+      "end_ms": 52040
+    },
+    {
+      "speaker": "A",
+      "text": "Okay, and how would you describe the pain? Is it kind of like an aching pain or is it a sharp or tight tightness kind of pain? How would you describe it?",
+      "start_ms": 53410,
+      "end_ms": 61570
+    },
+    {
+      "speaker": "B",
+      "text": "It feels dull. I feel like there's a lot of pressure on my chest.",
+      "start_ms": 61970,
+      "end_ms": 67330
+    },
+    {
+      "speaker": "A",
+      "text": "Okay, and how do you rate the pain right now on a scale of 0 to 10? 0 being the least amount of pain you felt in your life, 10 being the worst?",
+      "start_ms": 68130,
+      "end_ms": 75970
+    },
+    {
+      "speaker": "B",
+      "text": "Seven.",
+      "start_ms": 78460,
+      "end_ms": 78700
+    },
+    {
+      "speaker": "A",
+      "text": "Seven. Okay. Have you had any similar episodes before?",
+      "start_ms": 79660,
+      "end_ms": 83660
+    },
+    {
+      "speaker": "B",
+      "text": "No, I've never had any chest pain before.",
+      "start_ms": 84620,
+      "end_ms": 86540
+    },
+    {
+      "speaker": "A",
+      "text": "Okay, and is the pain just staying in the region, the left chest area that you mentioned, or is it traveling to any other part of your body?",
+      "start_ms": 87500,
+      "end_ms": 95420
+    },
+    {
+      "speaker": "B",
+      "text": "No, I'm kind of just feeling it right here on the left side.",
+      "start_ms": 96380,
+      "end_ms": 98940
+    },
+    {
+      "speaker": "A",
+      "text": "Okay. Is there anything that you do that makes the pain either get worse or go away or, like, get better?",
+      "start_ms": 99820,
+      "end_ms": 108290
+    },
+    {
+      "speaker": "B",
+      "text": "I think it's a bit. Bit worse if I'm moving around or when I was walking in here. I think it. It made it a bit worse, but nothing has seemed to make it any better since it's starting.",
+      "start_ms": 110370,
+      "end_ms": 122130
+    },
+    {
+      "speaker": "A",
+      "text": "Okay. And does it change at all from you changing positions, like, if you're standing up versus sitting down or laying down?",
+      "start_ms": 123089,
+      "end_ms": 130290
+    },
+    {
+      "speaker": "B",
+      "text": "I think it's a little bit worse when. When I'm laying down.",
+      "start_ms": 132210,
+      "end_ms": 135570
+    },
+    {
+      "speaker": "A",
+      "text": "Okay. And other than the pain that you've been having, have you been having any other symptoms like a cough or difficulty breathing or any pain when you're breathing in or out?",
+      "start_ms": 136740,
+      "end_ms": 148820
+    },
+    {
+      "speaker": "B",
+      "text": "I've felt a little bit short of breath or having difficulty breathing since yesterday when the. Sorry. Since the pain started, but just the difficulty breathing.",
+      "start_ms": 151620,
+      "end_ms": 165730
+    },
+    {
+      "speaker": "A",
+      "text": "Okay. And have you recently injured your chest or surrounding area at all, like from fall or anything like that?",
+      "start_ms": 166850,
+      "end_ms": 176850
+    },
+    {
+      "speaker": "B",
+      "text": "I do play rugby and was tackled by another player yesterday, but. But my chest felt fine after that.",
+      "start_ms": 178610,
+      "end_ms": 190380
+    },
+    {
+      "speaker": "A",
+      "text": "Okay, so. But the pain just started half an hour ago?",
+      "start_ms": 191420,
+      "end_ms": 193740
+    },
+    {
+      "speaker": "B",
+      "text": "Yeah.",
+      "start_ms": 194220,
+      "end_ms": 194700
+    },
+    {
+      "speaker": "A",
+      "text": "Okay. Have you been traveling at all recently?",
+      "start_ms": 195500,
+      "end_ms": 200380
+    },
+    {
+      "speaker": "B",
+      "text": "No. Been at home.",
+      "start_ms": 201580,
+      "end_ms": 202780
+    },
+    {
+      "speaker": "A",
+      "text": "Okay. Has anyone around you been sick at all?",
+      "start_ms": 203580,
+      "end_ms": 206380
+    },
+    {
+      "speaker": "B",
+      "text": "No. No.",
+      "start_ms": 208380,
+      "end_ms": 210060
+    },
+    {
+      "speaker": "A",
+      "text": "Okay. Have you been having any symptoms like nausea or vomiting or any fevers or chills?",
+      "start_ms": 210460,
+      "end_ms": 215500
+    },
+    {
+      "speaker": "B",
+      "text": "No nausea or vomiting, but I do feel a little bit hot today.",
+      "start_ms": 217770,
+      "end_ms": 223290
+    },
+    {
+      "speaker": "A",
+      "text": "Okay. Have you measured your temperature at all?",
+      "start_ms": 224730,
+      "end_ms": 227450
+    },
+    {
+      "speaker": "B",
+      "text": "I did, and it was 38 degrees.",
+      "start_ms": 231850,
+      "end_ms": 236090
+    },
+    {
+      "speaker": "A",
+      "text": "Okay. And have you been having any kind of swelling in your legs or feet?",
+      "start_ms": 237130,
+      "end_ms": 243290
+    },
+    {
+      "speaker": "B",
+      "text": "No swelling in my legs.",
+      "start_ms": 247300,
+      "end_ms": 249780
+    },
+    {
+      "speaker": "A",
+      "text": "Okay. Have you been feeling tired at all, like increasingly fatigued?",
+      "start_ms": 250260,
+      "end_ms": 254900
+    },
+    {
+      "speaker": "B",
+      "text": "No, my energy has been good.",
+      "start_ms": 256260,
+      "end_ms": 257780
+    },
+    {
+      "speaker": "A",
+      "text": "Okay. Have you been having any kind of thumping or palpitations or feel like your heart has been racing at all?",
+      "start_ms": 258580,
+      "end_ms": 265060
+    },
+    {
+      "speaker": "B",
+      "text": "It does feel like it's beating faster right now. It usually only feels like this when I'm playing sports.",
+      "start_ms": 268420,
+      "end_ms": 274220
+    },
+    {
+      "speaker": "A",
+      "text": "Okay. And have you noticed any changes in your skin at all, any rashes?",
+      "start_ms": 275340,
+      "end_ms": 281660
+    },
+    {
+      "speaker": "B",
+      "text": "No rashes.",
+      "start_ms": 282780,
+      "end_ms": 283660
+    },
+    {
+      "speaker": "A",
+      "text": "Okay. Have you had any cough or runny nose or sore throat, any kind of those symptoms in. In the past month?",
+      "start_ms": 284780,
+      "end_ms": 292460
+    },
+    {
+      "speaker": "B",
+      "text": "A few weeks ago my nose was a little runny, but that went away on its own. I haven't had any cough.",
+      "start_ms": 293580,
+      "end_ms": 302570
+    },
+    {
+      "speaker": "A",
+      "text": "Okay, and have you been feeling dizzy at all or have you fainted?",
+      "start_ms": 303530,
+      "end_ms": 308170
+    },
+    {
+      "speaker": "B",
+      "text": "No. Dizziness and. No, I haven't fainted at all.",
+      "start_ms": 310810,
+      "end_ms": 314570
+    },
+    {
+      "speaker": "A",
+      "text": "Okay, just a few more questions. Have you had any diagnosis made by any physician, anything like diabetes or high blood pressure?",
+      "start_ms": 315209,
+      "end_ms": 326110
+    },
+    {
+      "speaker": "B",
+      "text": "Yeah, I've been told I have high cholesterol and high blood pressure.",
+      "start_ms": 327470,
+      "end_ms": 333550
+    },
+    {
+      "speaker": "A",
+      "text": "Okay, and do you take any medications for these things?",
+      "start_ms": 334590,
+      "end_ms": 337550
+    },
+    {
+      "speaker": "B",
+      "text": "I do take medications for both blood pressure and cholesterol. Rosuvastatin and. Lisinopril, and I take a multivitamin.",
+      "start_ms": 340590,
+      "end_ms": 361860
+    },
+    {
+      "speaker": "A",
+      "text": "Okay. And do you have any allergies to any medications at all?",
+      "start_ms": 362740,
+      "end_ms": 366500
+    },
+    {
+      "speaker": "B",
+      "text": "No allergies.",
+      "start_ms": 367620,
+      "end_ms": 368580
+    },
+    {
+      "speaker": "A",
+      "text": "Okay. Have you at all in the past been hospitalized for any reason?",
+      "start_ms": 369620,
+      "end_ms": 373780
+    },
+    {
+      "speaker": "B",
+      "text": "No hospitalizations, any previous surgeries? No.",
+      "start_ms": 375460,
+      "end_ms": 380280
+    },
+    {
+      "speaker": "A",
+      "text": "Okay. And within your family, has anyone passed away from a heart attack or any cancers that weren't in the family?",
+      "start_ms": 381240,
+      "end_ms": 389400
+    },
+    {
+      "speaker": "B",
+      "text": "No.",
+      "start_ms": 390840,
+      "end_ms": 391240
+    },
+    {
+      "speaker": "A",
+      "text": "No. Okay. And currently, right now, do you live alone? Do you live with someone? And where do you live? Like an apartment house?",
+      "start_ms": 391880,
+      "end_ms": 399880
+    },
+    {
+      "speaker": "B",
+      "text": "I living in a house with my parents.",
+      "start_ms": 401880,
+      "end_ms": 407950
+    },
+    {
+      "speaker": "A",
+      "text": "Okay. And do you currently work?",
+      "start_ms": 408750,
+      "end_ms": 410910
+    },
+    {
+      "speaker": "B",
+      "text": "Yeah, I drive a bus for the city.",
+      "start_ms": 412190,
+      "end_ms": 414750
+    },
+    {
+      "speaker": "A",
+      "text": "Okay. And in your daily routine, would you say you get enough exercise throughout the week?",
+      "start_ms": 415790,
+      "end_ms": 424430
+    },
+    {
+      "speaker": "B",
+      "text": "Yeah, usually on Sundays I'll go for a run.",
+      "start_ms": 426350,
+      "end_ms": 428670
+    },
+    {
+      "speaker": "A",
+      "text": "Okay. And how about your diet? How's your diet? Like, just regularly, Usually.",
+      "start_ms": 429600,
+      "end_ms": 440760
+    },
+    {
+      "speaker": "B",
+      "text": "I feel like it's fairly balanced overall. I might eat out a little bit too often, but try to eat as many vegetables as I can.",
+      "start_ms": 440760,
+      "end_ms": 454320
+    },
+    {
+      "speaker": "A",
+      "text": "Okay. And do you smoke cigarettes at all?",
+      "start_ms": 455250,
+      "end_ms": 459090
+    },
+    {
+      "speaker": "B",
+      "text": "I do, yes. I've been smoking for the last 20 years, roughly.",
+      "start_ms": 460530,
+      "end_ms": 465490
+    },
+    {
+      "speaker": "A",
+      "text": "Okay, how much do you smoke on an average day?",
+      "start_ms": 466610,
+      "end_ms": 469490
+    },
+    {
+      "speaker": "B",
+      "text": "About a half a pack to a pack a day.",
+      "start_ms": 471730,
+      "end_ms": 473730
+    },
+    {
+      "speaker": "A",
+      "text": "Okay. And do you drink?",
+      "start_ms": 474450,
+      "end_ms": 477010
+    },
+    {
+      "speaker": "B",
+      "text": "No alcohol.",
+      "start_ms": 478690,
+      "end_ms": 479570
+    },
+    {
+      "speaker": "A",
+      "text": "Okay. And any recreational drugs like marijuana?",
+      "start_ms": 480780,
+      "end_ms": 484140
+    },
+    {
+      "speaker": "B",
+      "text": "No marijuana, but I have used crystal meth in the past.",
+      "start_ms": 487660,
+      "end_ms": 493100
+    },
+    {
+      "speaker": "A",
+      "text": "Okay, and when was the last time that you used crystal meth?",
+      "start_ms": 494460,
+      "end_ms": 498860
+    },
+    {
+      "speaker": "B",
+      "text": "Six days ago.",
+      "start_ms": 501740,
+      "end_ms": 502540
+    },
+    {
+      "speaker": "A",
+      "text": "Six days ago. Okay. And how often do you use crystal method?",
+      "start_ms": 503740,
+      "end_ms": 507430
+    },
+    {
+      "speaker": "B",
+      "text": "I would say a couple of times a month.",
+      "start_ms": 510860,
+      "end_ms": 513820
+    },
+    {
+      "speaker": "A",
+      "text": "Okay. All right. And for how long have you been using crystal now?",
+      "start_ms": 515580,
+      "end_ms": 520540
+    },
+    {
+      "speaker": "B",
+      "text": "For the last seven years.",
+      "start_ms": 522140,
+      "end_ms": 525980
+    },
+    {
+      "speaker": "A",
+      "text": "Seven years. Okay. All right, thank you.",
+      "start_ms": 526620,
+      "end_ms": 530140
+    }
+  ]
+}

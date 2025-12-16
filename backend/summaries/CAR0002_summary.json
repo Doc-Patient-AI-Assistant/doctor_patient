@@ -1,0 +1,27 @@
+{
+  "doctor_summary": "Patient presents with new-onset, worsening left-sided chest pain described as dull and pressure-like, rated 7/10, which started 30 minutes ago while shoveling. The pain worsens with movement and when lying down. Associated symptoms include shortness of breath/difficulty breathing since the pain started, a subjective fever of 38 degrees Celsius, and palpitations. Patient denies similar episodes previously. Patient plays rugby and was tackled yesterday, but reported no immediate chest pain after the incident.",
+  "symptoms": [
+    "Left-sided chest pain",
+    "Dull chest pain",
+    "Pressure on chest",
+    "Chest pain worsening",
+    "Shortness of breath",
+    "Difficulty breathing",
+    "Fever (38 degrees Celsius)",
+    "Heart beating faster",
+    "Pain worse with movement",
+    "Pain worse when laying down"
+  ],
+  "patient_history": [
+    "Plays rugby",
+    "Tackled yesterday",
+    "Never had chest pain before"
+  ],
+  "risk_factors": [
+    "Recent physical exertion (shoveling)",
+    "Recent chest trauma (rugby tackle)"
+  ],
+  "prescription": [],
+  "advice": [],
+  "recommended_action": ""
+}
